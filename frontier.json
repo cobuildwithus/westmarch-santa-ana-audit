@@ -1,0 +1,12 @@
+{
+  "slug": "santa-ana-audit",
+  "nodeId": "santa-ana-audit",
+  "title": "Santa Ana spending audit",
+  "shortLabel": "Santa Ana audit",
+  "question": "Where does Santa Ana's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-santa-ana-audit",
+  "benchmarkToolsSha": null
+}
